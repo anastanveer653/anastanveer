@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anas Tanveer · IT Infrastructure Engineer (Servers &amp; Networks)</title>
-  <meta name="description" content="Anas Tanveer is an IT infrastructure engineer in Karachi: Windows Server, Active Directory, Cisco networking, VMware, Grandstream VoIP and Vutlan monitoring, plus automation and .NET development. Open to on-site and remote roles.">
+  <meta name="description" content="Anas Tanveer is an IT infrastructure engineer in Karachi: Windows Server, Active Directory, Cisco networking, firewalls, Grandstream VoIP and Vutlan monitoring, plus automation with PowerShell and Ansible. Open to remote, contract and on-site roles.">
   <meta name="theme-color" content="#f2efe8">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://anastanveerr.vercel.app/">
 
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Anas Tanveer · IT Infrastructure Engineer">
-  <meta property="og:description" content="Servers, networks and the automation around them. Windows Server, Active Directory, Cisco, VMware, VoIP. Open to on-site and remote roles.">
+  <meta property="og:description" content="Servers, networks and the automation around them. Windows Server, Active Directory, Cisco, firewalls, VoIP. Open to remote, contract and on-site roles.">
   <meta property="og:url" content="https://anastanveerr.vercel.app/">
   <meta property="og:image" content="https://anastanveerr.vercel.app/assets/img/og.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -31,8 +31,8 @@
     "email": "mailto:anastanveer653@gmail.com",
     "url": "https://anastanveerr.vercel.app/",
     "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Iqra University" },
-    "knowsAbout": ["Windows Server", "Active Directory", "Cisco networking", "VMware", "VoIP", "PowerShell", "Ansible", "Terraform", ".NET", "SQL Server"],
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Iqra University" },
+    "knowsAbout": ["Windows Server", "Active Directory", "Cisco networking", "VMware", "VoIP", "pfSense", "PowerShell", "Ansible", "Terraform", "Docker", "Prometheus", "Grafana"],
     "sameAs": ["https://www.linkedin.com/in/anastanveer-it/", "https://github.com/anastanveer653"]
   }
   </script>
@@ -83,8 +83,8 @@
 
         <p class="hero__lede">
           Boring is the goal: nothing down, nothing on fire. I work on the server and network side:
-          <strong>Windows Server, Active Directory, Cisco networks, VMware, VoIP and data-center monitoring</strong>,
-          on-site, every day. With a BS in Computer Science, I also automate and code the parts that
+          <strong>Windows Server, Active Directory, Cisco switching, firewalls, VoIP and data-center monitoring</strong>,
+          on-site, every day. I'm also a BS Computer Science student, and I automate the parts that
           shouldn't be done by hand.
         </p>
 
@@ -97,7 +97,7 @@
 
         <div class="hero__tools">
           <p>Technologies I work with</p>
-          <img src="assets/img/tech-icons.svg" alt="Windows, Linux, PowerShell, Ansible, Terraform, Docker, AWS, C#, .NET" width="498" height="48">
+          <img src="assets/img/tech-icons.svg" alt="Windows, Linux, PowerShell, Ansible, Terraform, Docker, AWS" width="386" height="48">
         </div>
 
         <!-- Every number below is counted from the public repositories. -->
@@ -105,7 +105,7 @@
           <li><strong>107</strong><span>Windows hardening controls, mapped to CIS &amp; MITRE ATT&amp;CK</span></li>
           <li><strong>6</strong><span>Linux distributions tested in CI</span></li>
           <li><strong>21</strong><span>monitoring alerts, each unit-tested with a runbook</span></li>
-          <li><strong>5</strong><span>open-source infrastructure projects, CI on every push</span></li>
+          <li><strong>4</strong><span>open-source infrastructure projects, CI on every push</span></li>
         </ul>
       </div>
 
@@ -128,15 +128,15 @@
 
         <article class="step" data-step="network">
           <p class="step__id"><span>1 / 6</span>PP-01 · SW-01</p>
-          <h3>Switching &amp; routing</h3>
-          <p>Cisco routing and switching, VLANs, NAT and subnetting, and fault-finding with Wireshark when a link misbehaves.</p>
+          <h3>Switching &amp; VLANs</h3>
+          <p>Cisco switching and VLANs, with the routing, NAT and subnetting around them, and Wireshark for when a link misbehaves.</p>
           <p class="step__meta"><i class="led"></i>Daily, on-site</p>
         </article>
 
         <article class="step" data-step="firewall">
           <p class="step__id"><span>2 / 6</span>FW-01</p>
-          <h3>Firewalls &amp; VPN</h3>
-          <p>I configure and troubleshoot next-generation firewalls at work, and run pfSense on my own projects: rules, NAT and VPN.</p>
+          <h3>Firewalls</h3>
+          <p>I configure and troubleshoot next-generation firewalls at work, and built a pfSense lab in VMware: firewall rules, NAT, DHCP and network segmentation.</p>
           <p class="step__meta"><i class="led"></i>Daily, on-site</p>
         </article>
 
@@ -150,8 +150,8 @@
         <article class="step" data-step="hypervisor">
           <p class="step__id"><span>4 / 6</span>HV-01</p>
           <h3>Virtualization</h3>
-          <p>VMware ESXi and Workstation, and Hyper-V: the virtual machines the rest of the rack depends on.</p>
-          <p class="step__meta"><i class="led"></i>Daily, on-site</p>
+          <p>VMware ESXi and Workstation Pro. My Windows Server 2022 and pfSense labs both run on VMware virtual machines.</p>
+          <p class="step__meta"><i class="led led--amber"></i>Personal labs · <a href="#projects">see the projects</a></p>
         </article>
 
         <article class="step" data-step="voip">
@@ -164,8 +164,8 @@
         <article class="step" data-step="console">
           <p class="step__id"><span>6 / 6</span>KVM-01</p>
           <h3>Automation &amp; hardening</h3>
-          <p>PowerShell, Ansible and Terraform with GitHub Actions, so servers and cloud environments are built the same way every time. Windows Server hardened against CIS-mapped controls with preview and one-command rollback; Linux hardened with idempotent Ansible roles.</p>
-          <p>And when a team needs software, I write it: business apps in C#, .NET Blazor, EF Core and SQL Server, and command-line tools in Go.</p>
+          <p>PowerShell, Ansible and Terraform, so servers and cloud environments are built the same way every time. Windows Server hardened against CIS-mapped controls, with audit reports and rollback; Linux hardened with nftables, fail2ban, auditd and automatic security updates.</p>
+          <p>Then Prometheus and Grafana in Docker to watch it all, with a runbook behind every alert.</p>
           <p class="step__meta"><i class="led led--amber"></i>Open source · <a href="#projects">see the projects</a></p>
         </article>
       </div>
@@ -199,16 +199,15 @@
           </header>
           <div class="prose reveal">
             <p>
-              I'm the person people call when something stops working. At my current job I look after the servers,
-              network devices and end-user systems of an enterprise environment in Karachi: Active Directory and Group
-              Policy, DNS and DHCP, file servers and permissions, Cisco switching and routing, Grandstream VoIP, and
-              Vutlan monitoring for the server room and data-center equipment.
+              I'm the person people call when something stops working. At R&amp;I Electrical Appliances in Karachi I've
+              spent over a year on-site with the servers, network devices and end-user systems: Active Directory and
+              Group Policy, DNS and DHCP, file servers and permissions, Cisco switching, VLANs and firewalls,
+              Grandstream VoIP, and Vutlan monitoring for the data-center equipment.
             </p>
             <p>
-              My Computer Science degree means I don't stop at fixing things by hand. I harden Windows servers with
-              PowerShell, configure Linux with Ansible, describe cloud infrastructure in Terraform, monitor it all with
-              Prometheus and Grafana, and build software when a team needs it, like an HR and attendance platform in
-              .NET Blazor and SQL Server.
+              I'm also a BS Computer Science student at Iqra University, and I don't stop at fixing things by hand.
+              I harden Windows servers with PowerShell, configure Linux with Ansible, describe cloud infrastructure in
+              Terraform, and monitor it all with Prometheus and Grafana.
             </p>
           </div>
           <ul class="checks reveal">
@@ -220,7 +219,7 @@
 
           <dl class="facts reveal" aria-label="Quick facts">
             <div><dt>Current role</dt><dd>IT Support Officer<small>R&amp;I Electrical Appliances, on-site</small></dd></div>
-            <div><dt>Education</dt><dd>BS Computer Science<small>Iqra University, Karachi</small></dd></div>
+            <div><dt>Education</dt><dd>BS Computer Science student<small>Iqra University, Karachi</small></dd></div>
             <div><dt>Location</dt><dd>Karachi, Pakistan<small>UTC+5</small></dd></div>
             <div><dt>Open to</dt><dd>On-site · Remote · Contract<small>full-time or project-based</small></dd></div>
           </dl>
@@ -263,14 +262,15 @@
               <h3>Information Technology Support Officer</h3>
               <p class="log__org">R&amp;I Electrical Appliances (Pvt.) Ltd. · Karachi</p>
               <ul>
-                <li>Maintain enterprise IT infrastructure: servers, network devices and end-user systems.</li>
-                <li>Configure and troubleshoot Cisco switching and routing, VLANs and next-generation firewalls.</li>
-                <li>Configure and troubleshoot Vutlan monitoring systems and data-center equipment.</li>
+                <li>Administer Windows Server, Active Directory and Group Policy for end users.</li>
+                <li>Configure and troubleshoot Cisco switching, VLANs and next-generation firewalls.</li>
                 <li>Deploy and support Grandstream UCM IP PBX (VoIP) systems, including extensions and SIP accounts.</li>
-                <li>Diagnose and resolve Windows, networking and infrastructure problems; support hardware, software and printers.</li>
+                <li>Configure and troubleshoot Vutlan monitoring systems and data-center equipment.</li>
+                <li>Provide technical support for hardware, software, printers and network connectivity issues.</li>
+                <li>Diagnose and resolve Windows, networking and infrastructure-related problems.</li>
                 <li>Maintain IT assets, documentation and infrastructure security practices.</li>
               </ul>
-              <div class="chips"><span>Cisco</span><span>Vutlan</span><span>Grandstream UCM</span><span>Windows Server</span><span>NGFW</span></div>
+              <div class="chips"><span>Windows Server</span><span>Active Directory</span><span>Cisco</span><span>NGFW</span><span>Grandstream UCM</span><span>Vutlan</span></div>
             </div>
           </li>
 
@@ -288,6 +288,7 @@
                 <li>Configured and maintained the file server, shared folders and NTFS permissions.</li>
                 <li>Supported DNS, DHCP and network connectivity troubleshooting.</li>
                 <li>Installed and configured desktops, laptops, printers and other IT hardware.</li>
+                <li>Delivered end-user technical support by resolving Windows, hardware and software issues.</li>
               </ul>
               <div class="chips"><span>Active Directory</span><span>DNS / DHCP</span><span>File Server</span><span>NTFS</span></div>
             </div>
@@ -296,6 +297,7 @@
           <li class="log__item reveal">
             <div class="log__when">
               <span>Education</span>
+              <small>Student</small>
             </div>
             <div class="log__body">
               <h3>Bachelor of Science in Computer Science</h3>
@@ -313,7 +315,7 @@
         <header class="head head--row reveal">
           <div>
             <p class="head__no">05 / Projects</p>
-            <h2>Open-source work you can inspect</h2>
+            <h2>Open-source work and personal labs</h2>
           </div>
           <a class="link-arrow" href="https://github.com/anastanveer653" target="_blank" rel="noopener">All on GitHub <svg class="ic"><use href="assets/img/icons.svg#i-arrow-up-right"/></svg></a>
         </header>
@@ -407,43 +409,41 @@
 
             <article class="project project--code reveal">
               <span class="project__no" aria-hidden="true">05</span>
-              <figure class="term">
-                <figcaption>terminal</figcaption>
-<pre><code><span class="p">$</span> envy init
-<span class="p">$</span> envy set DATABASE_URL
-<span class="p">$</span> envy list -e production
-<span class="p">$</span> envy run -- npm run dev
-<span class="c"># secrets injected into the process</span></code></pre>
+              <figure class="term term--arch" aria-label="What the Windows Server lab is made of">
+                <figcaption>windows-server-lab</figcaption>
+                <div class="layers">
+                  <span>Directory <small>AD DS · OUs · Group Policy</small></span>
+                  <span>Network services <small>DNS · DHCP</small></span>
+                  <span>File &amp; print <small>shares · NTFS</small></span>
+                  <span>Clients <small>domain-joined</small></span>
+                </div>
               </figure>
               <div class="project__body">
-                <p class="project__cat">Security · Go CLI</p>
-                <h3>envy</h3>
-                <p>An encrypted, multi-environment .env manager (Argon2id + AES-256-GCM) with a git leak audit. One binary for Linux, macOS and Windows.</p>
-                <div class="chips"><span>Go</span><span>Argon2id</span><span>AES-256-GCM</span></div>
-                <div class="project__links">
-                  <a href="https://github.com/anastanveer653/envy" target="_blank" rel="noopener"><svg class="ic"><use href="assets/img/icons.svg#i-github"/></svg>Code</a>
-                  <a href="https://anastanveer653.github.io/envy/" target="_blank" rel="noopener"><svg class="ic"><use href="assets/img/icons.svg#i-arrow-up-right"/></svg>Website</a>
-                </div>
+                <p class="project__cat">Windows · Personal lab</p>
+                <h3>Enterprise Windows Server Lab</h3>
+                <p>A complete enterprise environment on Windows Server 2022 and VMware Workstation: a domain with DNS, DHCP and Group Policy, file and print services, and centrally managed clients.</p>
+                <div class="chips"><span>Windows Server 2022</span><span>Active Directory</span><span>Group Policy</span><span>VMware</span></div>
+                <div class="project__links"><span class="muted">Personal lab · no public repository</span></div>
               </div>
             </article>
 
             <article class="project project--code reveal">
               <span class="project__no" aria-hidden="true">06</span>
-              <figure class="term term--arch" aria-label="HR Time solution layers">
-                <figcaption>HrTime.slnx</figcaption>
+              <figure class="term term--arch" aria-label="What the pfSense lab is made of">
+                <figcaption>pfsense-lab</figcaption>
                 <div class="layers">
-                  <span>HrTime.Web <small>Blazor · ASP.NET Core Identity</small></span>
-                  <span>HrTime.Infrastructure <small>EF Core · SQL Server</small></span>
-                  <span>HrTime.Application <small>services · DTOs</small></span>
-                  <span>HrTime.Domain <small>entities · no dependencies</small></span>
+                  <span>External network <small>outside</small></span>
+                  <span>pfSense <small>firewall rules · NAT</small></span>
+                  <span>Segments <small>virtual networks · DHCP</small></span>
+                  <span>Internal clients <small>VMware VMs</small></span>
                 </div>
               </figure>
               <div class="project__body">
-                <p class="project__cat">Private · In development</p>
-                <h3>HR Time</h3>
-                <p>HR, attendance and leave management with role-based access, built on Clean Architecture with unit-tested attendance and leave engines.</p>
-                <div class="chips"><span>C#</span><span>.NET 10 Blazor</span><span>EF Core</span><span>SQL Server</span></div>
-                <div class="project__links"><span class="muted">Private repository · demo on request</span></div>
+                <p class="project__cat">Network security · Personal lab</p>
+                <h3>pfSense Firewall Lab</h3>
+                <p>A pfSense firewall installed and configured in VMware, with firewall rules, NAT, DHCP and segmented virtual networks controlling traffic between inside and outside.</p>
+                <div class="chips"><span>pfSense</span><span>NAT</span><span>Segmentation</span><span>VMware</span></div>
+                <div class="project__links"><span class="muted">Personal lab · no public repository</span></div>
               </div>
             </article>
           </div>
@@ -462,23 +462,23 @@
         <div class="skills">
           <div class="skills__row reveal">
             <h3>Servers &amp; directory</h3>
-            <div class="chips chips--lg"><span>Windows Server 2016–2025</span><span>Active Directory</span><span>Group Policy</span><span>DNS · DHCP</span><span>File &amp; print servers</span><span>NTFS permissions</span><span>Ubuntu · Debian · RHEL</span></div>
+            <div class="chips chips--lg"><span>Windows Server 2016 · 2019 · 2022</span><span>Windows 10 · 11</span><span>Active Directory</span><span>Group Policy</span><span>DNS · DHCP</span><span>File &amp; print servers</span><span>NTFS permissions</span><span>Ubuntu · Debian · Rocky Linux</span></div>
           </div>
           <div class="skills__row reveal">
             <h3>Networking &amp; security</h3>
-            <div class="chips chips--lg"><span>Cisco routing &amp; switching</span><span>VLAN · VPN · NAT</span><span>TCP/IP · subnetting</span><span>NGFW</span><span>pfSense</span><span>Wireshark</span><span>Windows Firewall</span><span>CIS hardening</span></div>
+            <div class="chips chips--lg"><span>Cisco switching</span><span>VLANs · routing</span><span>NAT · VPN</span><span>TCP/IP · subnetting</span><span>NGFW</span><span>pfSense</span><span>Windows Firewall</span><span>nftables · fail2ban</span><span>CIS benchmarks</span></div>
           </div>
           <div class="skills__row reveal">
             <h3>VoIP, data center &amp; virtualization</h3>
-            <div class="chips chips--lg"><span>Grandstream UCM</span><span>SIP · IP PBX</span><span>Vutlan monitoring</span><span>VMware ESXi</span><span>VMware Workstation</span><span>Hyper-V</span></div>
+            <div class="chips chips--lg"><span>Grandstream UCM</span><span>IP PBX · SIP trunks</span><span>Vutlan monitoring</span><span>VMware ESXi</span><span>VMware Workstation Pro</span></div>
           </div>
           <div class="skills__row reveal">
             <h3>Automation, cloud &amp; monitoring</h3>
-            <div class="chips chips--lg"><span>PowerShell</span><span>Bash</span><span>Ansible</span><span>Terraform</span><span>AWS</span><span>GitHub Actions</span><span>Docker</span><span>Prometheus</span><span>Grafana</span></div>
+            <div class="chips chips--lg"><span>PowerShell</span><span>Bash</span><span>Python</span><span>SQL</span><span>Ansible</span><span>Terraform · AWS</span><span>Docker</span><span>Prometheus</span><span>Grafana</span><span>Git</span></div>
           </div>
           <div class="skills__row reveal">
-            <h3>Programming &amp; data</h3>
-            <div class="chips chips--lg"><span>C#</span><span>.NET · Blazor</span><span>EF Core</span><span>SQL Server</span><span>SQL</span><span>Go</span><span>Python</span><span>Git</span></div>
+            <h3>Hardware &amp; tools</h3>
+            <div class="chips chips--lg"><span>Servers, desktops, laptops, printers</span><span>Wireshark</span><span>PuTTY</span><span>WinSCP</span><span>VS Code</span><span>Microsoft 365</span></div>
           </div>
         </div>
       </div>

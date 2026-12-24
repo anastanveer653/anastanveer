@@ -10,11 +10,11 @@ Personal site of Anas Tanveer, IT infrastructure engineer (servers and networks)
 
 - **Hero:** photo, role, availability, the tools I use, and four numbers from my public repositories.
 - **"What I do":** a 3D server rack sits beside the text. As you scroll, the device that matches each block of text slides out: patch panel and switch, firewall, server, virtualization host, IP PBX, monitoring unit, and a console drawer that opens. You can drag the rack to turn it, and click a device to jump to its text.
-- **About, how I work and experience:** my roles at R&I Electrical Appliances and my BS in Computer Science.
-- **Projects:** each one links to its repository, with real screenshots or code from that repository.
+- **About, how I work and experience:** my roles at R&I Electrical Appliances and my BS Computer Science studies.
+- **Projects:** four open-source projects that link to their repositories, with real screenshots or code, and two personal labs (Windows Server and pfSense).
 - **Skills and contact.**
 
-Everything on the page can be checked against my CV, my LinkedIn or the linked repositories. The rack is an illustration, not the layout of a real site.
+Everything on the page follows my CV (`docs/Anas_Tanveer_CV.pdf`) or the linked repositories. The rack is an illustration, not the layout of a real site.
 
 ## Stack
 
